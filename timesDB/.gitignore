@@ -1,0 +1,21 @@
+# --- Secrets and local configuration: never commit ---------------------------
+.env
+.env.*
+!.env.example
+
+# --- Real telemetry CSVs (~420 MB): keep them local, see data/README.md -------
+data/*.csv
+
+# --- Third-party course material (exercise statement PDFs). ------------------
+# Remove this line (or use `git add -f file.pdf`) if you really want to publish them.
+*.pdf
+
+# --- Word temporary / backup files --------------------------------------------
+~$*
+*.wbk
+*.tmp
+
+# --- Misc ----------------------------------------------------------------------
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,11 @@
+# Scripts and SQL run on Linux (WSL / containers): always LF line endings
+* text=auto
+*.sh text eol=lf
+*.sql text eol=lf
+*.yml text eol=lf
+.env.example text eol=lf
+
+# Binary files: never touch them
+*.docx binary
+*.pdf binary
+*.png binary

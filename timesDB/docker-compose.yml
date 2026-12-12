@@ -1,0 +1,92 @@
+# Projet Telemetrie : TimescaleDB-HA (PostgreSQL 18) + pgAdmin + pgweb
+# Toutes les valeurs viennent du fichier .env (voir .env.example), lu au démarrage.
+# Démarrage conseillé : ./scripts/start.sh (vérifie les ports avant "docker compose up").
+
+name: ${COMPOSE_PROJECT_NAME:-telemetrie}
+
+services:
+  db:
+    image: ${TIMESCALEDB_IMAGE:-timescale/timescaledb-ha:pg18}
+    container_name: ${COMPOSE_PROJECT_NAME:-telemetrie}_db
+    restart: unless-stopped
+    shm_size: 256mb
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:?POSTGRES_USER manquant dans .env}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?POSTGRES_PASSWORD manquant dans .env}
+      POSTGRES_DB: ${POSTGRES_DB:?POSTGRES_DB manquant dans .env}
+      TZ: ${TZ:-UTC}
+      PGTZ: ${TZ:-UTC}
+      # Paramètres lus par initdb/10-telemetrie.sql (\getenv) à la première initialisation
+      TELEMETRIE_CHUNK_INTERVAL: ${TELEMETRIE_CHUNK_INTERVAL:-7 days}
+      TELEMETRIE_COMPRESS_AFTER: ${TELEMETRIE_COMPRESS_AFTER:-}
+      TELEMETRIE_RETENTION: ${TELEMETRIE_RETENTION:-}
+    ports:
+      - "${BIND_ADDRESS:-127.0.0.1}:${POSTGRES_PORT:?POSTGRES_PORT manquant dans .env}:5432"
+    volumes:
+      # Le dossier de données de l'image HA est /home/postgres/pgdata/data
+      - pgdata:/home/postgres/pgdata
+      - ./initdb:/docker-entrypoint-initdb.d:ro
+      - ./sql:/sql:ro
+    healthcheck:
+      # -h 127.0.0.1 : n'est "prêt" que quand le vrai serveur écoute en TCP (pas le serveur temporaire d'init)
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -p 5432 -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+      start_period: 30s
+
+  pgadmin:
+    image: ${PGADMIN_IMAGE:-dpage/pgadmin4:latest}
+    container_name: ${COMPOSE_PROJECT_NAME:-telemetrie}_pgadmin
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      PGADMIN_DEFAULT_EMAIL: ${PGADMIN_DEFAULT_EMAIL:?PGADMIN_DEFAULT_EMAIL manquant dans .env}
+      PGADMIN_DEFAULT_PASSWORD: ${PGADMIN_DEFAULT_PASSWORD:?PGADMIN_DEFAULT_PASSWORD manquant dans .env}
+      PGADMIN_CONFIG_UPGRADE_CHECK_ENABLED: "False"
+      PGADMIN_SERVER_JSON_FILE: /pgadmin4/servers.json
+      TZ: ${TZ:-UTC}
+    ports:
+      - "${BIND_ADDRESS:-127.0.0.1}:${PGADMIN_PORT:?PGADMIN_PORT manquant dans .env}:80"
+    volumes:
+      - pgadmin_data:/var/lib/pgadmin
+    configs:
+      # Serveur pré-enregistré dans pgAdmin (importé au premier démarrage, volume pgadmin_data vide)
+      - source: pgadmin_servers
+        target: /pgadmin4/servers.json
+
+  pgweb:
+    image: ${PGWEB_IMAGE:-sosedoff/pgweb:latest}
+    container_name: ${COMPOSE_PROJECT_NAME:-telemetrie}_pgweb
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      # Mot de passe : utiliser des caractères sûrs pour une URL (lettres, chiffres, - _ .)
+      PGWEB_DATABASE_URL: postgres://${POSTGRES_USER}:${POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB}?sslmode=disable
+    ports:
+      - "${BIND_ADDRESS:-127.0.0.1}:${PGWEB_PORT:?PGWEB_PORT manquant dans .env}:8081"
+
+configs:
+  pgadmin_servers:
+    content: |
+      {
+        "Servers": {
+          "1": {
+            "Name": "Telemetrie (TimescaleDB-HA PG18)",
+            "Group": "Servers",
+            "Host": "db",
+            "Port": 5432,
+            "MaintenanceDB": "${POSTGRES_DB}",
+            "Username": "${POSTGRES_USER}",
+            "SSLMode": "prefer"
+          }
+        }
+      }
+
+volumes:
+  pgdata:
+  pgadmin_data:
