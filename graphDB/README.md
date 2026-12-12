@@ -1,5 +1,8 @@
 # Graphe F1 — Neo4j
 
+> Projet du dépôt [DAMAS3](../README.md), dossier `graphDB/` (ancien dépôt `f1-graph`, historique conservé).
+> Travaux préparatoires et exercices associés : [exercices/](exercices/).
+
 Base de données graphe des Grands Prix de Formule 1 (1950 à aujourd'hui), alimentée
 depuis l'API publique [Jolpica-F1](https://github.com/jolpica/jolpica-f1), successeur
 compatible de l'API Ergast.
