@@ -1,4 +1,7 @@
-# TimeSerieDatabase
+# timesDB : TimeSerieDatabase
+
+> Projet du dépôt [DAMAS3](../README.md), dossier `timesDB/` (ancien dépôt `TimeSerieDatabase`, historique conservé).
+> `queries_spool.txt` remplace l'ancien `Spool_out.docx`, qui en était une mise en page Word.
 
 A self-contained Docker environment for the **DAMAS3 time-series database exercises**: TimescaleDB-HA on
 PostgreSQL 18, with pgAdmin and pgweb, a `telemetrie` hypertable loaded from CSV files, and the 15 exercises
@@ -25,7 +28,7 @@ data/                   Put the telemetry CSV files here (not versioned) - see d
 examples/               sample_telemetrie.csv: tiny dataset to try the stack
 queries.sql             The 15 exercises (psql script)
 queries_spool.txt       Output of queries.sql: SQL statements, plans, results, timings
-Spool_out.docx          The same output formatted as a Word document
+docs/                   TimeSerie_database_exo.md: the exercise statement (converted from the course PDF)
 ```
 
 ## 1. Prerequisites
@@ -38,8 +41,8 @@ Spool_out.docx          The same output formatted as a Word document
 ## 2. Create the environment
 
 ```bash
-git clone https://github.com/<your-user>/TimeSerieDatabase.git
-cd TimeSerieDatabase
+git clone https://github.com/lanfr144/DAMAS3.git
+cd DAMAS3/timesDB
 
 cp .env.example .env        # then edit .env (at least the two CHANGE_ME passwords)
 bash scripts/start.sh       # checks .env and ports, then runs: docker compose up -d --wait
@@ -171,7 +174,7 @@ loaded**.
 | 14 | Toolkit statistics: `stats_agg`, rolling window, percentiles, time-weighted average |
 | 15 | Toolkit time series: candlestick (OHLC), `lttb` downsampling, `heartbeat_agg`, `state_agg` |
 
-Exercises 1-10 are the numbered exercises of the statement; 11-15 implement the example queries of the exercise PDF.
+Exercises 1-10 are the numbered exercises of the statement; 11-15 implement the example queries of the exercise statement (`docs/TimeSerie_database_exo.md`).
 
 ### Option A - psql inside the container (recommended, produces the spool)
 
@@ -254,8 +257,13 @@ docker compose down -v             # remove containers AND data (database starts
 
 ## 10. Security and data notes
 
-- `.env` (passwords) is **not** versioned; neither are the real telemetry CSV files nor the course PDFs
-  (see `.gitignore`).
+- `.env` (passwords) is **not** versioned; neither are the real telemetry CSV files nor binary documents (PDF, Word): statements are converted to
+  Markdown in `docs/` (see `.gitignore`).
 - By default the services only listen on `127.0.0.1`.
-- `queries_spool.txt` and `Spool_out.docx` contain real sample values (device ids, manufacturer, serial) from the
+- `queries_spool.txt` contains real sample values (device ids, manufacturer, serial) from the
   dataset. Keep the repository private if that data must not be published.
+
+## 11. Licence
+
+MIT, voir [../LICENSE](../LICENSE). L'énoncé converti dans `docs/` appartient au cours.
+`docs/brouillon_requetes.sql` rassemble mes premières notes de requêtes, avant `queries.sql`.
