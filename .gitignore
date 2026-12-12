@@ -1,0 +1,19 @@
+# Secrets : ne jamais versionner (seuls les .env.example sont versionnés)
+.env
+.env.*
+!.env.example
+
+# Documents binaires : les énoncés et comptes rendus sont convertis en Markdown
+*.docx
+*.pdf
+*.xlsx
+*.wbk
+~$*
+
+# Divers
+*.bak
+*.log
+__pycache__/
+.venv/
+.DS_Store
+Thumbs.db

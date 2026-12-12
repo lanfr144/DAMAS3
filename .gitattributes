@@ -1,0 +1,5 @@
+# Fins de ligne : LF partout (scripts .sh et fichiers montés dans les conteneurs Linux)
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.xlsx binary
