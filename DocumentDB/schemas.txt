@@ -1,0 +1,83 @@
+
+{
+	"_id": "farm12",
+	"name": "Prairie Home",
+	"location": { "country": "FR", "region": "Alpes" },
+	"animals": [
+		{ "tagId": "AN-001", "species": "cow", "birthDate": "2024-04-12", "weightKg": 720.5 },
+		{ "tagId": "AN-002", "species": "sheep", "birthDate": "2025-02-03", "weightKg": 65 }
+	]
+}
+
+
+db.createCollection('farms', {
+	validator: {
+		$jsonSchema: {
+			bsonType: 'object',
+			required: ['_id','name','location','animals'],
+			properties: {
+				_id: { bsonType: 'string', pattern: '^farm[0-9]+$' },
+				name: { bsonType: 'string', minLength: 3 },
+				location: {
+					bsonType: 'object',
+					required: ['country','region'],
+					properties: {
+						country: { bsonType: 'string', pattern: '^[A-Z]{2}$' },
+						region: { bsonType: 'string', pattern: '^[A-Z][a-z]+$' }
+					}
+				},
+				animals: {
+					bsonType: 'array',
+					minItems: 1,
+					items: {
+						bsonType: 'object',
+						required: ['tagId','species','birthDate','weightKg'],
+						properties: {
+							tagId: { bsonType: 'string', pattern: '^AN-[0-9]{3}$' },
+							species: { bsonType: 'string', enum: ['cow','sheep','goat','chicken','pig'] },
+							birthDate: { bsonType: 'string', pattern: '^\\d{4}-\\d{2}-\\d{2}$' }, // YYYY-MM-DD
+							weightKg: { bsonType: ['double','int','long'], minimum: 0 }
+						},
+						additionalProperties: false
+					}
+				}
+			},
+			additionalProperties: false
+		}
+	}
+});
+
+
+
+Examples (Improved over simple `^.+@.+$`)
+- Email (basic heuristic):
+	```javascript
+	email: { bsonType: 'string', pattern: '^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}$' }
+	```
+	Explanation: Local part chars + `@` + domain + dot + TLD 2+ letters.
+- Farm ID (e.g., `farm12`):
+	```javascript
+	farmId: { bsonType: 'string', pattern: '^farm[0-9]+$' }
+	```
+- Field ID (e.g., `field7`):
+	```javascript
+	fieldId: { bsonType: 'string', pattern: '^field[0-9]+$' }
+	```
+- Region (Capitalized word, letters only):
+	```javascript
+	region: { bsonType: 'string', pattern: '^[A-Z][a-z]+$' }
+	```
+- ISO-8601 UTC Timestamp (simplified):
+	```javascript
+	ts: { bsonType: 'string', pattern: '^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$' }
+	```
+	Note: Does not validate leap seconds or month/day correctness; for real time use, prefer storing as `Date` type.
+- Hex Device Code (e.g., `DEV-1A2B3C4D`):
+	```javascript
+	deviceCode: { bsonType: 'string', pattern: '^DEV-[A-F0-9]{8}$' }
+	```
+- Crop Name (letters + optional hyphen):
+	```javascript
+	crop: { bsonType: 'string', pattern: '^[A-Za-z]+(-[A-Za-z]+)?$' }
+	```
+

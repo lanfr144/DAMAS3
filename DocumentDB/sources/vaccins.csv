@@ -1,0 +1,96 @@
+type,âge animal,vaccin/médicaments,impropre en temps en année ou à vie
+bovins,0.04,Vaccin diarrhées néonatales (Rota/Corona/E.coli),0
+bovins,0.08,Vaccin respiratoire (VRS / PI3 / Mannheimia) - Primo,0
+bovins,0.16,Vaccin respiratoire (VRS / PI3 / Mannheimia) - Rappel,0
+bovins,0.25,Vaccin Fièvre Catarrhale Ovine (FCO) - Primo,0
+bovins,0.33,Vaccin Fièvre Catarrhale Ovine (FCO) - Rappel,0
+bovins,0.5,Vaccin Entérotoxémie (Clostridioses) - Primo,0
+bovins,0.58,Vaccin Entérotoxémie (Clostridioses) - Rappel,0
+bovins,1,Vaccin BVD / IBR - Rappel annuel,0
+bovins,1.33,Vaccin Fièvre Catarrhale Ovine (FCO) - Rappel annuel,0
+bovins,2,Vaccin BVD / IBR - Rappel annuel,0
+bovins,2.33,Vaccin Fièvre Catarrhale Ovine (FCO) - Rappel annuel,0
+bovins,3,Vaccin BVD / IBR - Rappel annuel,0
+bovins,3.5,*Antibiotique tétracycline (traitement curatif),0.077
+bovins,4,Vaccin BVD / IBR - Rappel annuel,0
+bovins,5,*Hormones anabolisantes (interdit UE),à vie
+ovins,0.08,Vaccin Entérotoxémie (Clostridioses) - Primo,0
+ovins,0.16,Vaccin Entérotoxémie (Clostridioses) - Rappel,0
+ovins,0.25,Vaccin Fièvre Catarrhale Ovine (FCO) - Primo,0
+ovins,0.33,Vaccin Fièvre Catarrhale Ovine (FCO) - Rappel,0
+ovins,0.5,Vaccin Piétin - Primo,0
+ovins,0.6,Vaccin Piétin - Rappel,0
+ovins,0.75,Vaccin Chlamydiose / Fièvre Q (avant lutte),0
+ovins,1.16,Vaccin Entérotoxémie (Clostridioses) - Rappel annuel,0
+ovins,1.33,Vaccin Fièvre Catarrhale Ovine (FCO) - Rappel annuel,0
+ovins,2.16,Vaccin Entérotoxémie (Clostridioses) - Rappel annuel,0
+ovins,2.5,*Antiparasitaire Ivermectine (délai viande),0.115
+ovins,3.16,Vaccin Entérotoxémie (Clostridioses) - Rappel annuel,0
+ovins,4.16,Vaccin Entérotoxémie (Clostridioses) - Rappel annuel,0
+caprins,0.08,Vaccin Entérotoxémie (Clostridioses) - Primo,0
+caprins,0.16,Vaccin Entérotoxémie (Clostridioses) - Rappel,0
+caprins,0.25,Vaccin Pasteurellose - Primo,0
+caprins,0.33,Vaccin Pasteurellose - Rappel,0
+caprins,0.75,Vaccin Chlamydiose / Fièvre Q (avant lutte),0
+caprins,1.16,Vaccin Entérotoxémie (Clostridioses) - Rappel annuel,0
+caprins,1.33,Vaccin Pasteurellose - Rappel annuel,0
+caprins,2.16,Vaccin Entérotoxémie (Clostridioses) - Rappel annuel,0
+caprins,3,*Anti-inflammatoire Flunixine,0.038
+caprins,3.16,Vaccin Entérotoxémie (Clostridioses) - Rappel annuel,0
+caprins,4.16,Vaccin Entérotoxémie (Clostridioses) - Rappel annuel,0
+porcins,0.06,Vaccin Mycoplasme (Pneumonie enzootique),0
+porcins,0.06,Vaccin Circovirose (PCV2),0
+porcins,0.1,Vaccin SDRP (Syndrome Dysgénésique et Respiratoire),0
+porcins,0.2,Vaccin Rouget du porc - Primo,0
+porcins,0.28,Vaccin Rouget du porc - Rappel,0
+porcins,0.45,*Antibiotique Amoxicilline (traitement),0.044
+porcins,0.55,Vaccin Parvovirose (reproducteurs) - Primo,0
+porcins,0.63,Vaccin Parvovirose (reproducteurs) - Rappel,0
+porcins,1.1,Vaccin Rouget / Parvovirose - Rappel,0
+porcins,1.6,Vaccin Rouget / Parvovirose - Rappel,0
+porcins,2.1,Vaccin Rouget / Parvovirose - Rappel,0
+cervidés,0.25,Vaccin Entérotoxémie (Clostridioses) - Primo,0
+cervidés,0.33,Vaccin Entérotoxémie (Clostridioses) - Rappel,0
+cervidés,0.4,Vaccin Yersiniose - Primo,0
+cervidés,0.48,Vaccin Yersiniose - Rappel,0
+cervidés,0.5,Vaccin Pasteurellose - Primo,0
+cervidés,0.58,Vaccin Pasteurellose - Rappel,0
+cervidés,1.33,Vaccin Entérotoxémie (Clostridioses) - Rappel annuel,0
+cervidés,2.33,Vaccin Entérotoxémie (Clostridioses) - Rappel annuel,0
+cervidés,3,*Tranquillisant Xylazine (capture),0.077
+cervidés,3.33,Vaccin Entérotoxémie (Clostridioses) - Rappel annuel,0
+cervidés,5.33,Vaccin Entérotoxémie (Clostridioses) - Rappel annuel,0
+bisons,0.6,Vaccin Entérotoxémie (Clostridioses) - Primo,0
+bisons,0.68,Vaccin Entérotoxémie (Clostridioses) - Rappel,0
+bisons,0.75,Vaccin Fièvre Catarrhale Ovine (FCO) - Primo,0
+bisons,0.83,Vaccin Fièvre Catarrhale Ovine (FCO) - Rappel,0
+bisons,0.83,Vaccin Pasteurellose,0
+bisons,1.68,Vaccin Entérotoxémie (Clostridioses) - Rappel annuel,0
+bisons,1.83,Vaccin Fièvre Catarrhale Ovine (FCO) - Rappel annuel,0
+bisons,2.68,Vaccin Entérotoxémie (Clostridioses) - Rappel annuel,0
+bisons,2.83,Vaccin Fièvre Catarrhale Ovine (FCO) - Rappel annuel,0
+bisons,4,*Antiparasitaire Doramectine,0.153
+bisons,5.68,Vaccin Entérotoxémie (Clostridioses) - Rappel annuel,0
+autruche,0.04,Vaccin Maladie de Newcastle - Primo,0
+autruche,0.12,Vaccin Maladie de Newcastle - Rappel,0
+autruche,0.16,Vaccin Entérotoxémie (Clostridioses),0
+autruche,0.25,Vaccin Variole aviaire,0
+autruche,0.5,Vaccin Maladie de Newcastle - Rappel,0
+autruche,0.8,*Antibiotique Enrofloxacine (interdit volaille),à vie
+autruche,1,Vaccin Maladie de Newcastle - Rappel annuel,0
+autruche,2,Vaccin Maladie de Newcastle - Rappel annuel,0
+autruche,5,Vaccin Maladie de Newcastle - Rappel annuel,0
+autruche,10,Vaccin Maladie de Newcastle - Rappel annuel,0
+chevaline,0.25,Vaccin Tétanos - Primo,0
+chevaline,0.33,Vaccin Tétanos - Rappel,0
+chevaline,0.5,Vaccin Grippe équine - Primo,0
+chevaline,0.58,Vaccin Grippe équine - Rappel,0
+chevaline,0.5,Vaccin Rhinopneumonie - Primo,0
+chevaline,0.58,Vaccin Rhinopneumonie - Rappel,0
+chevaline,0.5,*Phénylbutazone (anti-inflammatoire),à vie
+chevaline,1.08,Vaccin Grippe équine - Rappel,0
+chevaline,1.33,Vaccin Tétanos - Rappel,0
+chevaline,2.08,Vaccin Grippe équine - Rappel annuel,0
+chevaline,3,*Anesthésique Kétamine / Isoflurane (sans dérogation),à vie
+chevaline,4.33,Vaccin Tétanos - Rappel (tous les 3 ans),0
+chevaline,5,*Antibiotique Métronidazole,à vie

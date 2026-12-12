@@ -1,0 +1,15 @@
+# Secrets : ne jamais versionner
+.env
+.env.*
+!.env.example
+
+# Divers
+*.bak
+__pycache__/
+
+# Copies de travail Excel : la reference versionnee est sources/*.csv
+*.xlsx
+~$*
+
+tests/last_report.txt
+tests/report.txt

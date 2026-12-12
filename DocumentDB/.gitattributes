@@ -1,0 +1,3 @@
+# Fins de ligne : LF uniquement (jamais CRLF), dans le depot comme dans le dossier de travail
+* text=auto eol=lf
+*.xlsx binary

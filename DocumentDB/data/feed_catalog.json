@@ -1,0 +1,331 @@
+[
+ {
+  "_id": "ALI001",
+  "species": "bovins",
+  "fromAgeYears": 0.0,
+  "toAgeYears": 0.25,
+  "label": "Lait maternel (colostrum puis lait)"
+ },
+ {
+  "_id": "ALI002",
+  "species": "bovins",
+  "fromAgeYears": 0.08,
+  "toAgeYears": 0.5,
+  "label": "Aliment démarreur veau (granulés)"
+ },
+ {
+  "_id": "ALI003",
+  "species": "bovins",
+  "fromAgeYears": 0.15,
+  "toAgeYears": null,
+  "label": "Foin et paille"
+ },
+ {
+  "_id": "ALI004",
+  "species": "bovins",
+  "fromAgeYears": 0.25,
+  "toAgeYears": null,
+  "label": "Herbe (pâturage)"
+ },
+ {
+  "_id": "ALI005",
+  "species": "bovins",
+  "fromAgeYears": 0.5,
+  "toAgeYears": null,
+  "label": "Ensilage d'herbe et de maïs"
+ },
+ {
+  "_id": "ALI006",
+  "species": "bovins",
+  "fromAgeYears": 0.5,
+  "toAgeYears": null,
+  "label": "Céréales (orge, maïs) et tourteaux végétaux (soja, colza)"
+ },
+ {
+  "_id": "ALI007",
+  "species": "bovins",
+  "fromAgeYears": 0.5,
+  "toAgeYears": null,
+  "label": "Compléments minéraux et vitamines (CMV)"
+ },
+ {
+  "_id": "ALI008",
+  "species": "ovins",
+  "fromAgeYears": 0.0,
+  "toAgeYears": 0.2,
+  "label": "Lait maternel"
+ },
+ {
+  "_id": "ALI009",
+  "species": "ovins",
+  "fromAgeYears": 0.05,
+  "toAgeYears": 0.25,
+  "label": "Aliment granulé agneau démarrage"
+ },
+ {
+  "_id": "ALI010",
+  "species": "ovins",
+  "fromAgeYears": 0.1,
+  "toAgeYears": null,
+  "label": "Foin de prairie"
+ },
+ {
+  "_id": "ALI011",
+  "species": "ovins",
+  "fromAgeYears": 0.15,
+  "toAgeYears": null,
+  "label": "Herbe (pâturage)"
+ },
+ {
+  "_id": "ALI012",
+  "species": "ovins",
+  "fromAgeYears": 0.25,
+  "toAgeYears": null,
+  "label": "Céréales (orge, avoine, maïs) et luzerne déshydratée"
+ },
+ {
+  "_id": "ALI013",
+  "species": "ovins",
+  "fromAgeYears": 0.25,
+  "toAgeYears": null,
+  "label": "Pierres à lécher (sel et minéraux)"
+ },
+ {
+  "_id": "ALI014",
+  "species": "caprins",
+  "fromAgeYears": 0.0,
+  "toAgeYears": 0.16,
+  "label": "Lait maternel"
+ },
+ {
+  "_id": "ALI015",
+  "species": "caprins",
+  "fromAgeYears": 0.05,
+  "toAgeYears": 0.2,
+  "label": "Aliment démarrage chevreau"
+ },
+ {
+  "_id": "ALI016",
+  "species": "caprins",
+  "fromAgeYears": 0.08,
+  "toAgeYears": null,
+  "label": "Foin de haute qualité et luzerne"
+ },
+ {
+  "_id": "ALI017",
+  "species": "caprins",
+  "fromAgeYears": 0.15,
+  "toAgeYears": null,
+  "label": "Herbe, broussailles et feuillages (pâturage)"
+ },
+ {
+  "_id": "ALI018",
+  "species": "caprins",
+  "fromAgeYears": 0.2,
+  "toAgeYears": null,
+  "label": "Céréales (orge, avoine, maïs) et tourteaux (colza, tournesol)"
+ },
+ {
+  "_id": "ALI019",
+  "species": "caprins",
+  "fromAgeYears": 0.2,
+  "toAgeYears": null,
+  "label": "Minéraux et oligo-éléments"
+ },
+ {
+  "_id": "ALI020",
+  "species": "porcins",
+  "fromAgeYears": 0.0,
+  "toAgeYears": 0.08,
+  "label": "Lait maternel"
+ },
+ {
+  "_id": "ALI021",
+  "species": "porcins",
+  "fromAgeYears": 0.04,
+  "toAgeYears": 0.12,
+  "label": "Aliment 1er âge porcelet (farine/miettes)"
+ },
+ {
+  "_id": "ALI022",
+  "species": "porcins",
+  "fromAgeYears": 0.12,
+  "toAgeYears": 0.25,
+  "label": "Aliment 2e âge croissance (céréales et protéines)"
+ },
+ {
+  "_id": "ALI023",
+  "species": "porcins",
+  "fromAgeYears": 0.25,
+  "toAgeYears": null,
+  "label": "Céréales (blé, orge, maïs) et pois protéagineux"
+ },
+ {
+  "_id": "ALI024",
+  "species": "porcins",
+  "fromAgeYears": 0.25,
+  "toAgeYears": null,
+  "label": "Tourteaux de soja et de colza"
+ },
+ {
+  "_id": "ALI025",
+  "species": "porcins",
+  "fromAgeYears": 0.25,
+  "toAgeYears": null,
+  "label": "Lactosérum (petit-lait) et minéraux"
+ },
+ {
+  "_id": "ALI026",
+  "species": "cervidés",
+  "fromAgeYears": 0.0,
+  "toAgeYears": 0.33,
+  "label": "Lait maternel"
+ },
+ {
+  "_id": "ALI027",
+  "species": "cervidés",
+  "fromAgeYears": 0.1,
+  "toAgeYears": null,
+  "label": "Herbe (pâturage), jeunes pousses et feuillages"
+ },
+ {
+  "_id": "ALI028",
+  "species": "cervidés",
+  "fromAgeYears": 0.2,
+  "toAgeYears": null,
+  "label": "Foin (surtout en hiver)"
+ },
+ {
+  "_id": "ALI029",
+  "species": "cervidés",
+  "fromAgeYears": 0.33,
+  "toAgeYears": null,
+  "label": "Céréales (avoine, orge, maïs) et châtaignes/glands"
+ },
+ {
+  "_id": "ALI030",
+  "species": "cervidés",
+  "fromAgeYears": 0.33,
+  "toAgeYears": null,
+  "label": "Blocs minéraux"
+ },
+ {
+  "_id": "ALI031",
+  "species": "bisons",
+  "fromAgeYears": 0.0,
+  "toAgeYears": 0.58,
+  "label": "Lait maternel"
+ },
+ {
+  "_id": "ALI032",
+  "species": "bisons",
+  "fromAgeYears": 0.15,
+  "toAgeYears": null,
+  "label": "Herbe (pâturage extensif)"
+ },
+ {
+  "_id": "ALI033",
+  "species": "bisons",
+  "fromAgeYears": 0.25,
+  "toAgeYears": null,
+  "label": "Foin de prairie (distribution hivernale)"
+ },
+ {
+  "_id": "ALI034",
+  "species": "bisons",
+  "fromAgeYears": 0.6,
+  "toAgeYears": null,
+  "label": "Complément céréalier léger (avoine, orge) en finition"
+ },
+ {
+  "_id": "ALI035",
+  "species": "bisons",
+  "fromAgeYears": 0.6,
+  "toAgeYears": null,
+  "label": "Pierres à sel et minéraux"
+ },
+ {
+  "_id": "ALI036",
+  "species": "autruche",
+  "fromAgeYears": 0.0,
+  "toAgeYears": 0.16,
+  "label": "Aliment démarrage autruchon (granulés riches en protéines)"
+ },
+ {
+  "_id": "ALI037",
+  "species": "autruche",
+  "fromAgeYears": 0.05,
+  "toAgeYears": null,
+  "label": "Herbe fraîche hachée et luzerne"
+ },
+ {
+  "_id": "ALI038",
+  "species": "autruche",
+  "fromAgeYears": 0.16,
+  "toAgeYears": 0.5,
+  "label": "Aliment croissance autruche (granulés riches en fibres)"
+ },
+ {
+  "_id": "ALI039",
+  "species": "autruche",
+  "fromAgeYears": 0.25,
+  "toAgeYears": null,
+  "label": "Foin haché et ensilage d'herbe"
+ },
+ {
+  "_id": "ALI040",
+  "species": "autruche",
+  "fromAgeYears": 0.5,
+  "toAgeYears": null,
+  "label": "Céréales (maïs, orge, blé) et tourteaux de soja"
+ },
+ {
+  "_id": "ALI041",
+  "species": "autruche",
+  "fromAgeYears": 0.5,
+  "toAgeYears": null,
+  "label": "Grit (petits cailloux pour le gésier) et calcium (coquilles d'huîtres)"
+ },
+ {
+  "_id": "ALI042",
+  "species": "chevaline",
+  "fromAgeYears": 0.0,
+  "toAgeYears": 0.5,
+  "label": "Lait maternel"
+ },
+ {
+  "_id": "ALI043",
+  "species": "chevaline",
+  "fromAgeYears": 0.08,
+  "toAgeYears": 0.6,
+  "label": "Aliment poulain (granulés croissance)"
+ },
+ {
+  "_id": "ALI044",
+  "species": "chevaline",
+  "fromAgeYears": 0.15,
+  "toAgeYears": null,
+  "label": "Foin de prairie"
+ },
+ {
+  "_id": "ALI045",
+  "species": "chevaline",
+  "fromAgeYears": 0.2,
+  "toAgeYears": null,
+  "label": "Herbe (pâturage)"
+ },
+ {
+  "_id": "ALI046",
+  "species": "chevaline",
+  "fromAgeYears": 0.5,
+  "toAgeYears": null,
+  "label": "Céréales (avoine, orge, maïs floconné)"
+ },
+ {
+  "_id": "ALI047",
+  "species": "chevaline",
+  "fromAgeYears": 0.5,
+  "toAgeYears": null,
+  "label": "Pulpe de betterave et compléments minéraux"
+ }
+]

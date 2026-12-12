@@ -1,0 +1,1124 @@
+[
+ {
+  "_id": "VAC001",
+  "type": "vaccine",
+  "species": "bovins",
+  "ageYears": 0.04,
+  "label": "Vaccin diarrhées néonatales (Rota/Corona/E.coli)",
+  "product": [
+   "Rota",
+   "Corona",
+   "E.coli"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC002",
+  "type": "vaccine",
+  "species": "bovins",
+  "ageYears": 0.08,
+  "label": "Vaccin respiratoire (VRS / PI3 / Mannheimia) - Primo",
+  "product": [
+   "VRS",
+   "PI3",
+   "Mannheimia"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC003",
+  "type": "vaccine",
+  "species": "bovins",
+  "ageYears": 0.16,
+  "label": "Vaccin respiratoire (VRS / PI3 / Mannheimia) - Rappel",
+  "product": [
+   "VRS",
+   "PI3",
+   "Mannheimia"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC004",
+  "type": "vaccine",
+  "species": "bovins",
+  "ageYears": 0.25,
+  "label": "Vaccin Fièvre Catarrhale Ovine (FCO) - Primo",
+  "product": [
+   "Fièvre Catarrhale Ovine"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC005",
+  "type": "vaccine",
+  "species": "bovins",
+  "ageYears": 0.33,
+  "label": "Vaccin Fièvre Catarrhale Ovine (FCO) - Rappel",
+  "product": [
+   "Fièvre Catarrhale Ovine"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC006",
+  "type": "vaccine",
+  "species": "bovins",
+  "ageYears": 0.5,
+  "label": "Vaccin Entérotoxémie (Clostridioses) - Primo",
+  "product": [
+   "Entérotoxémie"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC007",
+  "type": "vaccine",
+  "species": "bovins",
+  "ageYears": 0.58,
+  "label": "Vaccin Entérotoxémie (Clostridioses) - Rappel",
+  "product": [
+   "Entérotoxémie"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC008",
+  "type": "vaccine",
+  "species": "bovins",
+  "ageYears": 1.0,
+  "label": "Vaccin BVD / IBR - Rappel annuel",
+  "product": [
+   "BVD",
+   "IBR"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC009",
+  "type": "vaccine",
+  "species": "bovins",
+  "ageYears": 1.33,
+  "label": "Vaccin Fièvre Catarrhale Ovine (FCO) - Rappel annuel",
+  "product": [
+   "Fièvre Catarrhale Ovine"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC010",
+  "type": "vaccine",
+  "species": "bovins",
+  "ageYears": 2.0,
+  "label": "Vaccin BVD / IBR - Rappel annuel",
+  "product": [
+   "BVD",
+   "IBR"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC011",
+  "type": "vaccine",
+  "species": "bovins",
+  "ageYears": 2.33,
+  "label": "Vaccin Fièvre Catarrhale Ovine (FCO) - Rappel annuel",
+  "product": [
+   "Fièvre Catarrhale Ovine"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC012",
+  "type": "vaccine",
+  "species": "bovins",
+  "ageYears": 3.0,
+  "label": "Vaccin BVD / IBR - Rappel annuel",
+  "product": [
+   "BVD",
+   "IBR"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "MED001",
+  "type": "treatment",
+  "species": "bovins",
+  "ageYears": 3.5,
+  "label": "Antibiotique tétracycline (traitement curatif)",
+  "unfitYears": 0.077,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC013",
+  "type": "vaccine",
+  "species": "bovins",
+  "ageYears": 4.0,
+  "label": "Vaccin BVD / IBR - Rappel annuel",
+  "product": [
+   "BVD",
+   "IBR"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "MED002",
+  "type": "treatment",
+  "species": "bovins",
+  "ageYears": 5.0,
+  "label": "Hormones anabolisantes (interdit UE)",
+  "unfitYears": null,
+  "unfitForLife": true
+ },
+ {
+  "_id": "VAC014",
+  "type": "vaccine",
+  "species": "ovins",
+  "ageYears": 0.08,
+  "label": "Vaccin Entérotoxémie (Clostridioses) - Primo",
+  "product": [
+   "Entérotoxémie"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC015",
+  "type": "vaccine",
+  "species": "ovins",
+  "ageYears": 0.16,
+  "label": "Vaccin Entérotoxémie (Clostridioses) - Rappel",
+  "product": [
+   "Entérotoxémie"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC016",
+  "type": "vaccine",
+  "species": "ovins",
+  "ageYears": 0.25,
+  "label": "Vaccin Fièvre Catarrhale Ovine (FCO) - Primo",
+  "product": [
+   "Fièvre Catarrhale Ovine"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC017",
+  "type": "vaccine",
+  "species": "ovins",
+  "ageYears": 0.33,
+  "label": "Vaccin Fièvre Catarrhale Ovine (FCO) - Rappel",
+  "product": [
+   "Fièvre Catarrhale Ovine"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC018",
+  "type": "vaccine",
+  "species": "ovins",
+  "ageYears": 0.5,
+  "label": "Vaccin Piétin - Primo",
+  "product": [
+   "Piétin"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC019",
+  "type": "vaccine",
+  "species": "ovins",
+  "ageYears": 0.6,
+  "label": "Vaccin Piétin - Rappel",
+  "product": [
+   "Piétin"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC020",
+  "type": "vaccine",
+  "species": "ovins",
+  "ageYears": 0.75,
+  "label": "Vaccin Chlamydiose / Fièvre Q (avant lutte)",
+  "product": [
+   "Chlamydiose",
+   "Fièvre Q"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC021",
+  "type": "vaccine",
+  "species": "ovins",
+  "ageYears": 1.16,
+  "label": "Vaccin Entérotoxémie (Clostridioses) - Rappel annuel",
+  "product": [
+   "Entérotoxémie"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC022",
+  "type": "vaccine",
+  "species": "ovins",
+  "ageYears": 1.33,
+  "label": "Vaccin Fièvre Catarrhale Ovine (FCO) - Rappel annuel",
+  "product": [
+   "Fièvre Catarrhale Ovine"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC023",
+  "type": "vaccine",
+  "species": "ovins",
+  "ageYears": 2.16,
+  "label": "Vaccin Entérotoxémie (Clostridioses) - Rappel annuel",
+  "product": [
+   "Entérotoxémie"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "MED003",
+  "type": "treatment",
+  "species": "ovins",
+  "ageYears": 2.5,
+  "label": "Antiparasitaire Ivermectine (délai viande)",
+  "unfitYears": 0.115,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC024",
+  "type": "vaccine",
+  "species": "ovins",
+  "ageYears": 3.16,
+  "label": "Vaccin Entérotoxémie (Clostridioses) - Rappel annuel",
+  "product": [
+   "Entérotoxémie"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC025",
+  "type": "vaccine",
+  "species": "ovins",
+  "ageYears": 4.16,
+  "label": "Vaccin Entérotoxémie (Clostridioses) - Rappel annuel",
+  "product": [
+   "Entérotoxémie"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC026",
+  "type": "vaccine",
+  "species": "caprins",
+  "ageYears": 0.08,
+  "label": "Vaccin Entérotoxémie (Clostridioses) - Primo",
+  "product": [
+   "Entérotoxémie"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC027",
+  "type": "vaccine",
+  "species": "caprins",
+  "ageYears": 0.16,
+  "label": "Vaccin Entérotoxémie (Clostridioses) - Rappel",
+  "product": [
+   "Entérotoxémie"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC028",
+  "type": "vaccine",
+  "species": "caprins",
+  "ageYears": 0.25,
+  "label": "Vaccin Pasteurellose - Primo",
+  "product": [
+   "Pasteurellose"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC029",
+  "type": "vaccine",
+  "species": "caprins",
+  "ageYears": 0.33,
+  "label": "Vaccin Pasteurellose - Rappel",
+  "product": [
+   "Pasteurellose"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC030",
+  "type": "vaccine",
+  "species": "caprins",
+  "ageYears": 0.75,
+  "label": "Vaccin Chlamydiose / Fièvre Q (avant lutte)",
+  "product": [
+   "Chlamydiose",
+   "Fièvre Q"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC031",
+  "type": "vaccine",
+  "species": "caprins",
+  "ageYears": 1.16,
+  "label": "Vaccin Entérotoxémie (Clostridioses) - Rappel annuel",
+  "product": [
+   "Entérotoxémie"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC032",
+  "type": "vaccine",
+  "species": "caprins",
+  "ageYears": 1.33,
+  "label": "Vaccin Pasteurellose - Rappel annuel",
+  "product": [
+   "Pasteurellose"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC033",
+  "type": "vaccine",
+  "species": "caprins",
+  "ageYears": 2.16,
+  "label": "Vaccin Entérotoxémie (Clostridioses) - Rappel annuel",
+  "product": [
+   "Entérotoxémie"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "MED004",
+  "type": "treatment",
+  "species": "caprins",
+  "ageYears": 3.0,
+  "label": "Anti-inflammatoire Flunixine",
+  "unfitYears": 0.038,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC034",
+  "type": "vaccine",
+  "species": "caprins",
+  "ageYears": 3.16,
+  "label": "Vaccin Entérotoxémie (Clostridioses) - Rappel annuel",
+  "product": [
+   "Entérotoxémie"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC035",
+  "type": "vaccine",
+  "species": "caprins",
+  "ageYears": 4.16,
+  "label": "Vaccin Entérotoxémie (Clostridioses) - Rappel annuel",
+  "product": [
+   "Entérotoxémie"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC036",
+  "type": "vaccine",
+  "species": "porcins",
+  "ageYears": 0.06,
+  "label": "Vaccin Mycoplasme (Pneumonie enzootique)",
+  "product": [
+   "Mycoplasme"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC037",
+  "type": "vaccine",
+  "species": "porcins",
+  "ageYears": 0.06,
+  "label": "Vaccin Circovirose (PCV2)",
+  "product": [
+   "Circovirose"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC038",
+  "type": "vaccine",
+  "species": "porcins",
+  "ageYears": 0.1,
+  "label": "Vaccin SDRP (Syndrome Dysgénésique et Respiratoire)",
+  "product": [
+   "SDRP"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC039",
+  "type": "vaccine",
+  "species": "porcins",
+  "ageYears": 0.2,
+  "label": "Vaccin Rouget du porc - Primo",
+  "product": [
+   "Rouget du porc"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC040",
+  "type": "vaccine",
+  "species": "porcins",
+  "ageYears": 0.28,
+  "label": "Vaccin Rouget du porc - Rappel",
+  "product": [
+   "Rouget du porc"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "MED005",
+  "type": "treatment",
+  "species": "porcins",
+  "ageYears": 0.45,
+  "label": "Antibiotique Amoxicilline (traitement)",
+  "unfitYears": 0.044,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC041",
+  "type": "vaccine",
+  "species": "porcins",
+  "ageYears": 0.55,
+  "label": "Vaccin Parvovirose (reproducteurs) - Primo",
+  "product": [
+   "Parvovirose"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC042",
+  "type": "vaccine",
+  "species": "porcins",
+  "ageYears": 0.63,
+  "label": "Vaccin Parvovirose (reproducteurs) - Rappel",
+  "product": [
+   "Parvovirose"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC043",
+  "type": "vaccine",
+  "species": "porcins",
+  "ageYears": 1.1,
+  "label": "Vaccin Rouget / Parvovirose - Rappel",
+  "product": [
+   "Rouget",
+   "Parvovirose"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC044",
+  "type": "vaccine",
+  "species": "porcins",
+  "ageYears": 1.6,
+  "label": "Vaccin Rouget / Parvovirose - Rappel",
+  "product": [
+   "Rouget",
+   "Parvovirose"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC045",
+  "type": "vaccine",
+  "species": "porcins",
+  "ageYears": 2.1,
+  "label": "Vaccin Rouget / Parvovirose - Rappel",
+  "product": [
+   "Rouget",
+   "Parvovirose"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC046",
+  "type": "vaccine",
+  "species": "cervidés",
+  "ageYears": 0.25,
+  "label": "Vaccin Entérotoxémie (Clostridioses) - Primo",
+  "product": [
+   "Entérotoxémie"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC047",
+  "type": "vaccine",
+  "species": "cervidés",
+  "ageYears": 0.33,
+  "label": "Vaccin Entérotoxémie (Clostridioses) - Rappel",
+  "product": [
+   "Entérotoxémie"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC048",
+  "type": "vaccine",
+  "species": "cervidés",
+  "ageYears": 0.4,
+  "label": "Vaccin Yersiniose - Primo",
+  "product": [
+   "Yersiniose"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC049",
+  "type": "vaccine",
+  "species": "cervidés",
+  "ageYears": 0.48,
+  "label": "Vaccin Yersiniose - Rappel",
+  "product": [
+   "Yersiniose"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC050",
+  "type": "vaccine",
+  "species": "cervidés",
+  "ageYears": 0.5,
+  "label": "Vaccin Pasteurellose - Primo",
+  "product": [
+   "Pasteurellose"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC051",
+  "type": "vaccine",
+  "species": "cervidés",
+  "ageYears": 0.58,
+  "label": "Vaccin Pasteurellose - Rappel",
+  "product": [
+   "Pasteurellose"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC052",
+  "type": "vaccine",
+  "species": "cervidés",
+  "ageYears": 1.33,
+  "label": "Vaccin Entérotoxémie (Clostridioses) - Rappel annuel",
+  "product": [
+   "Entérotoxémie"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC053",
+  "type": "vaccine",
+  "species": "cervidés",
+  "ageYears": 2.33,
+  "label": "Vaccin Entérotoxémie (Clostridioses) - Rappel annuel",
+  "product": [
+   "Entérotoxémie"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "MED006",
+  "type": "treatment",
+  "species": "cervidés",
+  "ageYears": 3.0,
+  "label": "Tranquillisant Xylazine (capture)",
+  "unfitYears": 0.077,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC054",
+  "type": "vaccine",
+  "species": "cervidés",
+  "ageYears": 3.33,
+  "label": "Vaccin Entérotoxémie (Clostridioses) - Rappel annuel",
+  "product": [
+   "Entérotoxémie"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC055",
+  "type": "vaccine",
+  "species": "cervidés",
+  "ageYears": 5.33,
+  "label": "Vaccin Entérotoxémie (Clostridioses) - Rappel annuel",
+  "product": [
+   "Entérotoxémie"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC056",
+  "type": "vaccine",
+  "species": "bisons",
+  "ageYears": 0.6,
+  "label": "Vaccin Entérotoxémie (Clostridioses) - Primo",
+  "product": [
+   "Entérotoxémie"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC057",
+  "type": "vaccine",
+  "species": "bisons",
+  "ageYears": 0.68,
+  "label": "Vaccin Entérotoxémie (Clostridioses) - Rappel",
+  "product": [
+   "Entérotoxémie"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC058",
+  "type": "vaccine",
+  "species": "bisons",
+  "ageYears": 0.75,
+  "label": "Vaccin Fièvre Catarrhale Ovine (FCO) - Primo",
+  "product": [
+   "Fièvre Catarrhale Ovine"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC059",
+  "type": "vaccine",
+  "species": "bisons",
+  "ageYears": 0.83,
+  "label": "Vaccin Fièvre Catarrhale Ovine (FCO) - Rappel",
+  "product": [
+   "Fièvre Catarrhale Ovine"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC060",
+  "type": "vaccine",
+  "species": "bisons",
+  "ageYears": 0.83,
+  "label": "Vaccin Pasteurellose",
+  "product": [
+   "Pasteurellose"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC061",
+  "type": "vaccine",
+  "species": "bisons",
+  "ageYears": 1.68,
+  "label": "Vaccin Entérotoxémie (Clostridioses) - Rappel annuel",
+  "product": [
+   "Entérotoxémie"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC062",
+  "type": "vaccine",
+  "species": "bisons",
+  "ageYears": 1.83,
+  "label": "Vaccin Fièvre Catarrhale Ovine (FCO) - Rappel annuel",
+  "product": [
+   "Fièvre Catarrhale Ovine"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC063",
+  "type": "vaccine",
+  "species": "bisons",
+  "ageYears": 2.68,
+  "label": "Vaccin Entérotoxémie (Clostridioses) - Rappel annuel",
+  "product": [
+   "Entérotoxémie"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC064",
+  "type": "vaccine",
+  "species": "bisons",
+  "ageYears": 2.83,
+  "label": "Vaccin Fièvre Catarrhale Ovine (FCO) - Rappel annuel",
+  "product": [
+   "Fièvre Catarrhale Ovine"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "MED007",
+  "type": "treatment",
+  "species": "bisons",
+  "ageYears": 4.0,
+  "label": "Antiparasitaire Doramectine",
+  "unfitYears": 0.153,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC065",
+  "type": "vaccine",
+  "species": "bisons",
+  "ageYears": 5.68,
+  "label": "Vaccin Entérotoxémie (Clostridioses) - Rappel annuel",
+  "product": [
+   "Entérotoxémie"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC066",
+  "type": "vaccine",
+  "species": "autruche",
+  "ageYears": 0.04,
+  "label": "Vaccin Maladie de Newcastle - Primo",
+  "product": [
+   "Maladie de Newcastle"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC067",
+  "type": "vaccine",
+  "species": "autruche",
+  "ageYears": 0.12,
+  "label": "Vaccin Maladie de Newcastle - Rappel",
+  "product": [
+   "Maladie de Newcastle"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC068",
+  "type": "vaccine",
+  "species": "autruche",
+  "ageYears": 0.16,
+  "label": "Vaccin Entérotoxémie (Clostridioses)",
+  "product": [
+   "Entérotoxémie"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC069",
+  "type": "vaccine",
+  "species": "autruche",
+  "ageYears": 0.25,
+  "label": "Vaccin Variole aviaire",
+  "product": [
+   "Variole aviaire"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC070",
+  "type": "vaccine",
+  "species": "autruche",
+  "ageYears": 0.5,
+  "label": "Vaccin Maladie de Newcastle - Rappel",
+  "product": [
+   "Maladie de Newcastle"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "MED008",
+  "type": "treatment",
+  "species": "autruche",
+  "ageYears": 0.8,
+  "label": "Antibiotique Enrofloxacine (interdit volaille)",
+  "unfitYears": null,
+  "unfitForLife": true
+ },
+ {
+  "_id": "VAC071",
+  "type": "vaccine",
+  "species": "autruche",
+  "ageYears": 1.0,
+  "label": "Vaccin Maladie de Newcastle - Rappel annuel",
+  "product": [
+   "Maladie de Newcastle"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC072",
+  "type": "vaccine",
+  "species": "autruche",
+  "ageYears": 2.0,
+  "label": "Vaccin Maladie de Newcastle - Rappel annuel",
+  "product": [
+   "Maladie de Newcastle"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC073",
+  "type": "vaccine",
+  "species": "autruche",
+  "ageYears": 5.0,
+  "label": "Vaccin Maladie de Newcastle - Rappel annuel",
+  "product": [
+   "Maladie de Newcastle"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC074",
+  "type": "vaccine",
+  "species": "autruche",
+  "ageYears": 10.0,
+  "label": "Vaccin Maladie de Newcastle - Rappel annuel",
+  "product": [
+   "Maladie de Newcastle"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC075",
+  "type": "vaccine",
+  "species": "chevaline",
+  "ageYears": 0.25,
+  "label": "Vaccin Tétanos - Primo",
+  "product": [
+   "Tétanos"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC076",
+  "type": "vaccine",
+  "species": "chevaline",
+  "ageYears": 0.33,
+  "label": "Vaccin Tétanos - Rappel",
+  "product": [
+   "Tétanos"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC077",
+  "type": "vaccine",
+  "species": "chevaline",
+  "ageYears": 0.5,
+  "label": "Vaccin Grippe équine - Primo",
+  "product": [
+   "Grippe équine"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC078",
+  "type": "vaccine",
+  "species": "chevaline",
+  "ageYears": 0.58,
+  "label": "Vaccin Grippe équine - Rappel",
+  "product": [
+   "Grippe équine"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC079",
+  "type": "vaccine",
+  "species": "chevaline",
+  "ageYears": 0.5,
+  "label": "Vaccin Rhinopneumonie - Primo",
+  "product": [
+   "Rhinopneumonie"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC080",
+  "type": "vaccine",
+  "species": "chevaline",
+  "ageYears": 0.58,
+  "label": "Vaccin Rhinopneumonie - Rappel",
+  "product": [
+   "Rhinopneumonie"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "MED009",
+  "type": "treatment",
+  "species": "chevaline",
+  "ageYears": 0.5,
+  "label": "Phénylbutazone (anti-inflammatoire)",
+  "unfitYears": null,
+  "unfitForLife": true
+ },
+ {
+  "_id": "VAC081",
+  "type": "vaccine",
+  "species": "chevaline",
+  "ageYears": 1.08,
+  "label": "Vaccin Grippe équine - Rappel",
+  "product": [
+   "Grippe équine"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC082",
+  "type": "vaccine",
+  "species": "chevaline",
+  "ageYears": 1.33,
+  "label": "Vaccin Tétanos - Rappel",
+  "product": [
+   "Tétanos"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "VAC083",
+  "type": "vaccine",
+  "species": "chevaline",
+  "ageYears": 2.08,
+  "label": "Vaccin Grippe équine - Rappel annuel",
+  "product": [
+   "Grippe équine"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "MED010",
+  "type": "treatment",
+  "species": "chevaline",
+  "ageYears": 3.0,
+  "label": "Anesthésique Kétamine / Isoflurane (sans dérogation)",
+  "unfitYears": null,
+  "unfitForLife": true
+ },
+ {
+  "_id": "VAC084",
+  "type": "vaccine",
+  "species": "chevaline",
+  "ageYears": 4.33,
+  "label": "Vaccin Tétanos - Rappel (tous les 3 ans)",
+  "product": [
+   "Tétanos"
+  ],
+  "unfitYears": 0.0,
+  "unfitForLife": false
+ },
+ {
+  "_id": "MED011",
+  "type": "treatment",
+  "species": "chevaline",
+  "ageYears": 5.0,
+  "label": "Antibiotique Métronidazole",
+  "unfitYears": null,
+  "unfitForLife": true
+ }
+]

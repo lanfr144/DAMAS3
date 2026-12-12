@@ -1,0 +1,6 @@
+farm
+- animals
+-- diet [code (6 char), description, quantity (int), period ()] 
+-- medical
+--- medical_events [code (6 char), description, date (ISO-8601 TZ), vet (email)]
+--- vaccinations [code (6 char), product [ elements (varchar)], description, date (ISO-8601 TZ), vet (email)]

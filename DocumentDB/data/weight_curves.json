@@ -1,0 +1,219 @@
+[
+ {
+  "_id": "bovins",
+  "commonNames": [
+   "vaches",
+   "taureaux",
+   "veaux"
+  ],
+  "points": [
+   {
+    "ageYears": 0.0,
+    "weightKg": 45.0
+   },
+   {
+    "ageYears": 1.0,
+    "weightKg": 450.0
+   },
+   {
+    "ageYears": 2.0,
+    "weightKg": 650.0
+   },
+   {
+    "ageYears": 3.0,
+    "weightKg": 825.0
+   },
+   {
+    "ageYears": 6.0,
+    "weightKg": 1331.25
+   },
+   {
+    "ageYears": 7.0,
+    "weightKg": 1500.0
+   }
+  ]
+ },
+ {
+  "_id": "ovins",
+  "commonNames": [
+   "moutons",
+   "brebis",
+   "agneaux"
+  ],
+  "points": [
+   {
+    "ageYears": 0.0,
+    "weightKg": 4.0
+   },
+   {
+    "ageYears": 0.25,
+    "weightKg": 37.5
+   },
+   {
+    "ageYears": 1.0,
+    "weightKg": 60.0
+   },
+   {
+    "ageYears": 6.0,
+    "weightKg": 120.0
+   }
+  ]
+ },
+ {
+  "_id": "caprins",
+  "commonNames": [
+   "chèvres",
+   "boucs",
+   "chevreaux"
+  ],
+  "points": [
+   {
+    "ageYears": 0.0,
+    "weightKg": 3.0
+   },
+   {
+    "ageYears": 0.083,
+    "weightKg": 12.5
+   },
+   {
+    "ageYears": 1.0,
+    "weightKg": 50.0
+   },
+   {
+    "ageYears": 6.0,
+    "weightKg": 100.0
+   }
+  ]
+ },
+ {
+  "_id": "porcins",
+  "commonNames": [
+   "cochons",
+   "truies",
+   "porcelets"
+  ],
+  "points": [
+   {
+    "ageYears": 0.0,
+    "weightKg": 1.0
+   },
+   {
+    "ageYears": 0.25,
+    "weightKg": 45.0
+   },
+   {
+    "ageYears": 0.5,
+    "weightKg": 120.0
+   },
+   {
+    "ageYears": 3.0,
+    "weightKg": 350.0
+   }
+  ]
+ },
+ {
+  "_id": "cervidés",
+  "commonNames": [
+   "cerfs",
+   "daims"
+  ],
+  "points": [
+   {
+    "ageYears": 0.0,
+    "weightKg": 8.0
+   },
+   {
+    "ageYears": 1.0,
+    "weightKg": 90.0
+   },
+   {
+    "ageYears": 7.0,
+    "weightKg": 240.0
+   }
+  ]
+ },
+ {
+  "_id": "bisons",
+  "commonNames": [
+   "bisons"
+  ],
+  "points": [
+   {
+    "ageYears": 0.0,
+    "weightKg": 25.0
+   },
+   {
+    "ageYears": 1.0,
+    "weightKg": 250.0
+   },
+   {
+    "ageYears": 2.0,
+    "weightKg": 425.0
+   },
+   {
+    "ageYears": 2.5,
+    "weightKg": 550.0
+   },
+   {
+    "ageYears": 7.0,
+    "weightKg": 1000.0
+   }
+  ]
+ },
+ {
+  "_id": "autruche",
+  "commonNames": [
+   "autruche"
+  ],
+  "points": [
+   {
+    "ageYears": -0.115,
+    "weightKg": 1.4
+   },
+   {
+    "ageYears": 0.0,
+    "weightKg": 1.0
+   },
+   {
+    "ageYears": 0.5,
+    "weightKg": 60.0
+   },
+   {
+    "ageYears": 1.0,
+    "weightKg": 110.0
+   },
+   {
+    "ageYears": 4.0,
+    "weightKg": 160.0
+   }
+  ]
+ },
+ {
+  "_id": "chevaline",
+  "commonNames": [
+   "cheval"
+  ],
+  "points": [
+   {
+    "ageYears": 0.0,
+    "weightKg": 80.0
+   },
+   {
+    "ageYears": 0.5,
+    "weightKg": 450.0
+   },
+   {
+    "ageYears": 1.0,
+    "weightKg": 650.0
+   },
+   {
+    "ageYears": 2.0,
+    "weightKg": 850.0
+   },
+   {
+    "ageYears": 6.0,
+    "weightKg": 1200.0
+   }
+  ]
+ }
+]

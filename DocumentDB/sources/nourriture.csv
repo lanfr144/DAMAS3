@@ -1,0 +1,48 @@
+Type,âge de début,âge de fin,nourriture
+bovins,0,0.25,Lait maternel (colostrum puis lait)
+bovins,0.08,0.5,Aliment démarreur veau (granulés)
+bovins,0.15,99,Foin et paille
+bovins,0.25,99,Herbe (pâturage)
+bovins,0.5,99,Ensilage d'herbe et de maïs
+bovins,0.5,99,"Céréales (orge, maïs) et tourteaux végétaux (soja, colza)"
+bovins,0.5,99,Compléments minéraux et vitamines (CMV)
+ovins,0,0.2,Lait maternel
+ovins,0.05,0.25,Aliment granulé agneau démarrage
+ovins,0.1,99,Foin de prairie
+ovins,0.15,99,Herbe (pâturage)
+ovins,0.25,99,"Céréales (orge, avoine, maïs) et luzerne déshydratée"
+ovins,0.25,99,Pierres à lécher (sel et minéraux)
+caprins,0,0.16,Lait maternel
+caprins,0.05,0.2,Aliment démarrage chevreau
+caprins,0.08,99,Foin de haute qualité et luzerne
+caprins,0.15,99,"Herbe, broussailles et feuillages (pâturage)"
+caprins,0.2,99,"Céréales (orge, avoine, maïs) et tourteaux (colza, tournesol)"
+caprins,0.2,99,Minéraux et oligo-éléments
+porcins,0,0.08,Lait maternel
+porcins,0.04,0.12,Aliment 1er âge porcelet (farine/miettes)
+porcins,0.12,0.25,Aliment 2e âge croissance (céréales et protéines)
+porcins,0.25,99,"Céréales (blé, orge, maïs) et pois protéagineux"
+porcins,0.25,99,Tourteaux de soja et de colza
+porcins,0.25,99,Lactosérum (petit-lait) et minéraux
+cervidés,0,0.33,Lait maternel
+cervidés,0.1,99,"Herbe (pâturage), jeunes pousses et feuillages"
+cervidés,0.2,99,Foin (surtout en hiver)
+cervidés,0.33,99,"Céréales (avoine, orge, maïs) et châtaignes/glands"
+cervidés,0.33,99,Blocs minéraux
+bisons,0,0.58,Lait maternel
+bisons,0.15,99,Herbe (pâturage extensif)
+bisons,0.25,99,Foin de prairie (distribution hivernale)
+bisons,0.6,99,"Complément céréalier léger (avoine, orge) en finition"
+bisons,0.6,99,Pierres à sel et minéraux
+autruche,0,0.16,Aliment démarrage autruchon (granulés riches en protéines)
+autruche,0.05,99,Herbe fraîche hachée et luzerne
+autruche,0.16,0.5,Aliment croissance autruche (granulés riches en fibres)
+autruche,0.25,99,Foin haché et ensilage d'herbe
+autruche,0.5,99,"Céréales (maïs, orge, blé) et tourteaux de soja"
+autruche,0.5,99,Grit (petits cailloux pour le gésier) et calcium (coquilles d'huîtres)
+chevaline,0,0.5,Lait maternel
+chevaline,0.08,0.6,Aliment poulain (granulés croissance)
+chevaline,0.15,99,Foin de prairie
+chevaline,0.2,99,Herbe (pâturage)
+chevaline,0.5,99,"Céréales (avoine, orge, maïs floconné)"
+chevaline,0.5,99,Pulpe de betterave et compléments minéraux
