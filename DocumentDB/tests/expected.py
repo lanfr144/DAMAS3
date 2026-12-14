@@ -247,3 +247,43 @@ def invariants(dump):
         if len(vets) > 2:
             P["N09"].append(f"{f['_id']}: {len(vets)} veterinaires (attendu <= 2)")
     return P
+
+
+# ----------------------------------------------------------------------------- questions de l'enonce (docs/questions_requetes.md)
+def _fnum(fid):
+    return int(fid[4:])
+
+
+def questions_prof(data):
+    """Reponses attendues des 21 questions, sous la forme normalisee que produit queries/questions_prof.js :
+    liste triee d'identifiants de fermes, ou {ferme: valeur}."""
+    farms = data["farms"]
+    S = lambda pred: sorted((f["_id"] for f in farms if pred(f)), key=_fnum)
+    has = lambda f, fn: any(fn(a) for a in f["animals"])
+    first = lambda f, fn: next((a for a in f["animals"] if fn(a)), None)
+    out = {}
+    out["Q01"] = [[f["_id"], f["name"], f["location"]["country"], f["location"]["region"]] for f in farms]
+    out["Q02"] = S(lambda f: f["location"]["country"] == "FR")
+    out["Q03"] = S(lambda f: f["location"]["region"][0] in "AB")
+    out["Q04"] = S(lambda f: has(f, lambda a: a["species"] == "porcins"))
+    out["Q05"] = S(lambda f: {"ovins", "caprins"} <= {a["species"] for a in f["animals"]})
+    out["Q06"] = S(lambda f: not has(f, lambda a: a["species"] == "chicken"))
+    out["Q07"] = S(lambda f: len(f["animals"]) == 6)
+    out["Q07b"] = S(lambda f: len(f["animals"]) == len(farms[-1]["animals"]))   # variante : autant d'animaux que la derniere ferme
+    out["Q08"] = {f["_id"]: len(f["animals"]) for f in farms}
+    out["Q09"] = S(lambda f: has(f, lambda a: a["species"] == "bovins") and has(f, lambda a: a["weightKg"] < 10))
+    out["Q10"] = S(lambda f: has(f, lambda a: a["species"] == "bovins" and a["weightKg"] < 10))
+    out["Q11"] = {f["_id"]: first(f, lambda a: a["species"] == "bovins" and a["weightKg"] > 700)["tagId"]
+                  for f in farms if has(f, lambda a: a["species"] == "bovins" and a["weightKg"] > 700)}
+    out["Q12"] = {f["_id"]: "AN-016" for f in farms if has(f, lambda a: a["tagId"] == "AN-016")}
+    out["Q13"] = S(lambda f: has(f, lambda a: any(e["vet"] == "dr.petit@veto-alpes.example" for e in a["medical"]["medical_events"])))
+    out["Q14"] = S(lambda f: has(f, lambda a: any("Tétanos" in v["product"] for v in a["medical"]["vaccinations"])))
+    out["Q15"] = S(lambda f: has(f, lambda a: any(v["vet"].endswith("@veto-ardennes.example") for v in a["medical"]["vaccinations"])))
+    out["Q16"] = S(lambda f: has(f, lambda a: not a["medical"]["vaccinations"]))
+    out["Q17"] = {f["_id"]: sum(a["species"] in ("ovins", "caprins") for a in f["animals"]) for f in farms}
+    out["Q18"] = {f["_id"]: first(f, lambda a: a["species"] == "ovins" and a["weightKg"] < 60)["tagId"]
+                  for f in farms if has(f, lambda a: a["species"] == "ovins" and a["weightKg"] < 60)}
+    out["Q19"] = S(lambda f: has(f, lambda a: a["species"] == "porcins" and any(e["code"] == "MED005" for e in a["medical"]["medical_events"])))
+    out["Q20"] = S(lambda f: has(f, lambda a: a["species"] == "caprins" and any(v["code"] == "VAC030" for v in a["medical"]["vaccinations"])))
+    out["Q21"] = S(lambda f: has(f, lambda a: a["species"] == "chicken" and a["medical"]["medical_events"]))
+    return out

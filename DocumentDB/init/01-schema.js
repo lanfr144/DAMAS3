@@ -159,7 +159,7 @@ db.createCollection('feed_catalog', {               // nourriture.xlsx
 
 // ---------------------------------------------------------------- index
 // tagId unique sur toute la base (AN-001 .. AN-999)
-db.farms.createIndex({ 'animals.tagId': 1 }, { unique: true });
+db.farms.createIndex({ 'animals.tagId': 1 }, { unique: true, name: 'ux_animal_tag' });
 db.farms.createIndex({ 'animals.species': 1 });
 db.farms.createIndex({ 'animals.medical.medical_events.code': 1 });
 db.farms.createIndex({ 'animals.medical.vaccinations.code': 1 });

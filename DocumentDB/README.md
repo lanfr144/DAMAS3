@@ -162,10 +162,17 @@ et le script `tools/convert_dates.py`.
 ├── start.sh / start.ps1      ├── init/01-schema.js     collections, validateurs, index
 ├── .env.example              ├── init/02-seed.js       insertion (généré)
 ├── generate_seed.py          ├── tools/convert_dates.py, tools/xlsx_to_csv.py
-├── sources/*.csv             ├── docs/DATES.md, tests/   tests d'intégration (run_tests.py, queries/, js/)
+├── sources/*.csv             ├── docs/DATES.md, docs/questions_requetes.md   questions de l'énoncé : requêtes et réponses
+│                             ├── queries/questions_prof.js                   les mêmes requêtes, exécutables
+│                             ├── tests/   tests d'intégration (run_tests.py, queries/, js/)
 │   poids_age, vaccins,       ├── schemas.txt, what_will_be_needed.txt   énoncé
 │   nourriture                └── *.xlsx   copies de travail Excel (non versionnées)
 ```
+
+## Questions de l'énoncé
+
+[docs/questions_requetes.md](docs/questions_requetes.md) donne, pour chacune des 21 questions, la requête `mongosh` et sa réponse sur
+les données de ce dépôt ; [queries/questions_prof.js](queries/questions_prof.js) les exécute toutes d'un coup.
 
 ## Tests
 
@@ -187,6 +194,7 @@ python3 tests/run_tests.py --only Q1,N04   # seulement certains identifiants (pr
 | `N01–N09` | règles métier relues dans la base (tags, 3–7 variétés, 5–25 animaux, poids, un reproducteur par cheptel, œufs, lait maternel, foin, vaccins, traitements, vétérinaires) |
 | `V:*` | 32 documents valides/invalides soumis aux validateurs (dans des collections temporaires `zz_*`) |
 | `Q1–Q4` | vaccins à faire, inaptes à l'abattage (3 dates), cheptel n'ayant jamais mangé un aliment, élevage exclusivement au foin |
+| `QP` | les 21 questions de l'énoncé (`queries/questions_prof.js`) et l'index `ux_animal_tag` |
 | `P01`, `R01–R03` | persistance après `down`/`up` ; port déjà attribué (`--strict`), port libre suivant |
 
 Les valeurs attendues sont calculées **en Python** (`tests/expected.py`) à partir de `data/*.json`, jamais par MongoDB.

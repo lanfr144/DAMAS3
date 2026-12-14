@@ -342,6 +342,21 @@ add("Q4b", "Cas 4 - nourris exclusivement de foin, lait maternel ignore", make_q
 add("Q4c", "Cas 4 - bovins nourris exclusivement de foin", make_q4("bovins", "bovins"))
 
 
+@test("QP", "Questions de l enonce : 21 requetes + 1 variante (queries/questions_prof.js, docs/questions_requetes.md) et index ux_animal_tag")
+def qp(c):
+    got = c.mongo((ROOT / "queries" / "questions_prof.js").read_text(encoding="utf-8"))
+    exp = E.questions_prof(c.data)
+    bad = [k for k in exp if got.get(k) != exp[k]]
+    if bad:
+        return False, f"{len(bad)} question(s) differente(s) :\n" + show(
+            f"{k}: attendu {str(exp[k])[:90]} / obtenu {str(got.get(k))[:90]}" for k in bad)
+    plan = got.get("Q12_plan", {})
+    if plan.get("collscan") or plan.get("index") != "ux_animal_tag":
+        return False, (f"Q12 : plan {plan} (attendu : aucun COLLSCAN, index ux_animal_tag). Base creee avant le renommage ? "
+                       "voir docs/questions_requetes.md, section Index.")
+    return True, f"{len(exp)} reponses conformes ; Q12 : index {plan['index']}, etapes {plan.get('stages')}"
+
+
 @test("Z01", "Aucun reste de test dans la base (seulement les 4 collections attendues)")
 def z01(c):
     got = c.mongo(c.script("js/cleanup.js"))["collections"]
